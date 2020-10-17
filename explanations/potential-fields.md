@@ -36,5 +36,11 @@ self.field.add_field(
         multiplier = 1.2 # 50 cm/s
     )
 )
+
+"""
+lambda x: 1 é semelhante a
+def func(x):
+return 1
+"""
 ```
 
