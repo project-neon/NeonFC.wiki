@@ -8,11 +8,11 @@
 
 - #### Compartamento na simulação
 
-![Potential Field](../images/nfc_simple_point_field.gif)
+![Potential Field](images/nfc_simple_point_field.gif)
 
 - #### Visualização do Campo Potencial
 
-![Potential Field](../images/nfc_potential_field.png)
+![Potential Field](images/nfc_potential_field.png)
 
 * #### Código
 
