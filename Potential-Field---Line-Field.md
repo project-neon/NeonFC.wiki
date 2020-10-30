@@ -20,11 +20,11 @@ Campos Potenciais
 
 * #### Comportamento na simulação
 
-* ![Line Field](images/nfc_line_field.gif)
+![Line Field](images/nfc_line_field.gif)
 
 * #### Visualização do Campo Potencial
 
-* ![Line Field](images/nfc_line_field.png)
+![Line Field](images/nfc_line_field.png)
 
 * #### Código
 
