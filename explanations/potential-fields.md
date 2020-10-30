@@ -1,4 +1,4 @@
-## Campos Potenciais
+Campos Potenciais
 
 ### Parametros:
 
@@ -44,3 +44,34 @@ return 1
 """
 ```
 
+### Campo de Ponto usando função de decaimento (PointField)
+
+* #### Compartamento na simulação
+
+![Potential Field](images/nfc_x2_point_field.gif)
+
+* #### Visualização do Campo Potencial
+
+![Potential Field](images/nfc_x2_point_field.png)
+
+* #### Código
+
+  ```python
+  self.field.add_field(
+      algorithims.fields.PointField(
+          self.match,
+          target = (0.75, 0.65),
+          radius = 0.1, # 30cm
+          decay = lambda x: x**2,
+          field_limits = [0.75*2 , 0.65*2],
+          multiplier = 0.5 # 50 cm/s
+      )
+  )
+  """
+  lambda x: x**2 é semelhante a
+  def func(x):
+  return x**2
+  """
+  ```
+
+  
