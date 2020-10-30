@@ -29,5 +29,5 @@ Essa Wiki tem como objetivo documentar a estrutura, algoritmos e tecnologias usa
 #### Algoritmos de path finding
 - [A*](explanations/astar)
 - [Campos Potencias](explanations/potential-fields)
--- [Campo de ponto](explanations/Potential-Field:-Point-Field)
+   * [Campo de ponto](explanations/Potential-Field:-Point-Field)
 - [Window Dynamic Approach](explanations/wda)
