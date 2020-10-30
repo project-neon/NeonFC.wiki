@@ -105,7 +105,7 @@ self.field.add_field(
 
 * #### Comportamento do Campo Potencial
 
-  ![Potential Field](/home/alexsandro/Workspaces/NeonFC.wiki/images/nfc_30cm_max_point_field.png)
+  ![Potential Field](images/nfc_30cm_max_point_field.png)
 
 * #### Código
 
@@ -141,13 +141,16 @@ self.field.add_field(
 self.field.add_field(
     algorithims.fields.PointField(
         self.match,
-        target = lambda m: (m.ball.x, m.ball.x),
+        target = lambda m: (m.ball.x, m.ball.y),
         radius = 0.3, # 30cm
         decay = lambda x: x**2,
         field_limits = [0.75*2 , 0.65*2],
         multiplier = 0.5 # 50 cm/s
     )
 )
+"""
+Na lambda do target, 'm' representa o objeto match.
+"""
 ```
 
 
