@@ -101,3 +101,54 @@ self.field.add_field(
 )
 ```
 
+### Campo de Ponto usando função de decaimento (30cm radius, 50 cm radius_max PointField)
+
+* #### Comportamento do Campo Potencial
+
+  ![Potential Field](/home/alexsandro/Workspaces/NeonFC.wiki/images/nfc_30cm_max_point_field.png)
+
+* #### Código
+
+```python
+self.field.add_field(
+    algorithims.fields.PointField(
+        self.match,
+        target = (0.75, 0.65),
+        radius = 0.3, # 30cm
+        radius = 0.5, # 50cm
+        decay = lambda x: x**2,
+        field_limits = [0.75*2 , 0.65*2],
+        multiplier = 0.5 # 50 cm/s
+    )
+)
+```
+
+
+
+
+
+
+
+### Campo de Ponto usando alvo móvel
+
+* #### Comportamento na simulação
+
+  ![Potential Field](images/nfc_ball_point_field.gif)
+
+* #### Código
+
+```python
+self.field.add_field(
+    algorithims.fields.PointField(
+        self.match,
+        target = lambda m: (m.ball.x, m.ball.x),
+        radius = 0.3, # 30cm
+        decay = lambda x: x**2,
+        field_limits = [0.75*2 , 0.65*2],
+        multiplier = 0.5 # 50 cm/s
+    )
+)
+```
+
+
+
