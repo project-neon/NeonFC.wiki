@@ -27,3 +27,19 @@ Campos Potenciais
 * ![Line Field](images/nfc_line_field.png)
 
 * #### Código
+
+```python
+        self.field.add_field(
+            algorithims.fields.LineField(
+                self.match,
+                target = (0.75, 0.65),
+                theta = math.pi/2,
+                line_size = 0.5,
+                line_dist = 0.25,
+                line_dist_max = 0.5,
+                decay = lambda x: x,
+                multiplier = 0.5
+            )
+        )
+```
+
