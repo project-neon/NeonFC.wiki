@@ -30,4 +30,7 @@ Essa Wiki tem como objetivo documentar a estrutura, algoritmos e tecnologias usa
 - [A*](explanations/astar)
 - [Campos Potencias](explanations/potential-fields)
    * [Campo de ponto](Potential-Field---Point-Field)
+   * [Campo de linha](Potential-Field---Line-Field)
+   * [Campo tangencial](Potential-Field---Tangential-Field)
+   
 - [Window Dynamic Approach](explanations/wda)
