@@ -90,3 +90,9 @@ O método compute, do objeto behaviour (que atribuimos como o nosso field) já s
 * Considere que haverão outros robôs em campo e também as paredes, considere se o campo potencial que você esta construindo é possível, se possível teste a exaustão!
 
 * O arquivo [pfScratch.py](https://github.com/project-neon/NeonFC/blob/master/strategy/tests/pfScratch.py) é um molde inicial para desenvolver campos potenciais e tem documentação auxiliar a esta.
+
+
+#### Campos Potenciais Implementados
+* [Point-Field](Potential-Field---Point-Field)
+* [Line-Field](Potential-Field---Line-Field)
+* [Tangential-Field](Potential-Field---Tangential-Field)
