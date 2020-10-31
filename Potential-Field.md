@@ -88,3 +88,5 @@ O método compute, do objeto behaviour (que atribuimos como o nosso field) já s
 * Lembre-se que caso dois campos operem na mesma região, eles irão se somar! o que pode acarretar em velocidades muito maiores do que você inicialmente desejava ou em espaços no campo onde o somatório zera, resultando no robô parado!
 
 * Considere que haverão outros robôs em campo e também as paredes, considere se o campo potencial que você esta construindo é possível, se possível teste a exaustão!
+
+* O arquivo [pfScratch.py](https://github.com/project-neon/NeonFC/blob/master/strategy/tests/pfScratch.py) é um molde inicial para desenvolver campos potenciais e tem documentação auxiliar a esta.
