@@ -43,3 +43,75 @@ Campos Potenciais
         )
 ```
 
+### Campo de Line angulo 1.2 radiano (LineField)
+
+* #### Visualização do Campo Potencial
+
+![Line Field](images/nfc_line_12_field.png)
+
+* #### Código
+
+```python
+        self.field.add_field(
+            algorithims.fields.LineField(
+                self.match,
+                target = (0.75, 0.65),
+                theta = 1.2,
+                line_size = 0.5,
+                line_dist = 0.25,
+                line_dist_max = 0.5,
+                decay = lambda x: x,
+                multiplier = 0.5
+            )
+        )
+```
+
+### Campo de Line Single size (LineField)
+
+* #### Visualização do Campo Potencial
+
+  ![Line Field](images/nfc_line_size_single_side_field.png)
+
+* #### Código
+
+  ```Python
+  self.field.add_field(
+      algorithims.fields.LineField(
+          self.match,
+          target = (0.75, 0.65),
+          theta = math.pi/2,
+          line_size = 0.5,
+          line_dist = 0.25,
+          line_dist_max = 0.5,
+          decay = lambda x: x,
+          multiplier = 0.5,
+          line_size_single_side = True
+      )
+  )
+  ```
+
+  
+
+### Campo de Line Single Dist (LineField)
+
+* #### Visualização do Campo Potencial
+
+  ![Line Field](images/nfc_line_dist_single_size_field.png)
+
+#### Código
+
+```Python
+self.field.add_field(
+    algorithims.fields.LineField(
+        self.match,
+        target = (0.75, 0.65),
+        theta = math.pi/2,
+        line_size = 0.5,
+        line_dist = 0.25,
+        line_dist_max = 0.5,
+        decay = lambda x: x,
+        multiplier = 0.5,
+        line_dist_single_side = True
+    )
+)
+```
