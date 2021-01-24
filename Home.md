@@ -15,22 +15,21 @@ Essa Wiki tem como objetivo documentar a estrutura, algoritmos e tecnologias usa
 ### Usando o NeonFC para IEEE VSSS Virtual com FIRASim
 
 - [Conhecendo a Modalidade](ieee-virtual/conhecendo-a-modalidade)
-- [Instalando o Firasim (Simulador)](ieee-virtual/instalando-o-firasim)
-- [Instalando o NeonFC](ieee-virtual/instalando-o-neonfc)
-- [Iniciando um partida](ieee-virtual/iniciando-uma-partida)
-- [Gerando binarios para partida](ieee-virtual/binarios)
+- [Instalando o Firasim (Simulador)](ieee-virtual---instalando-o-firasim)
+- [Instalando o NeonFC](ieee-virtual---instalando-o-neonfc)
+- [Iniciando um partida](ieee-virtual---iniciando-uma-partida)
 
 ### Algoritmos usados
 
 #### Algoritmos de controle
-- [PID Control](explanations/pid-control)
-- [Simple LQR](explanations/simple-lqr)
+- [PID Control](explanations---pid-control)
+- [Simple LQR](explanations---simple-lqr)
 
 #### Algoritmos de path finding
-- [A*](explanations/astar)
+- [A*](astar)
 - [Campos Potencias](Potential-Field)
    * [Campo de ponto](Potential-Field---Point-Field)
    * [Campo de linha](Potential-Field---Line-Field)
    * [Campo tangencial](Potential-Field---Tangential-Field)
    
-- [Window Dynamic Approach](explanations/wda)
+- [Window Dynamic Approach](wda)
