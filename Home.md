@@ -16,7 +16,7 @@ Essa Wiki tem como objetivo documentar a estrutura, algoritmos e tecnologias usa
 
 - [Conhecendo a Modalidade](IEEE-VSS-virtual---conhecendo-a-modalidade)
 - [Instalando o Firasim (Simulador)](IEEE-VSS-virtual---conhecendo-a-modalidade)
-- [Instalando o NeonFC](IEEE-VSS-virtual---Instalando-o-NeonFC)
+- [Instalando o NeonFC](IEEE VSS virtual Instalando o NeonFC)
 - [Iniciando um partida](IEEE-VSS-virtual---Iniciando-uma-partida)
 
 ### Algoritmos usados
