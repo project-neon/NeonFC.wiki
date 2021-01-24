@@ -23,7 +23,7 @@ Essa Wiki tem como objetivo documentar a estrutura, algoritmos e tecnologias usa
 ### Algoritmos usados
 
 #### Algoritmos de controle
-- [PID Contro](explanations/pid-control)
+- [PID Control](explanations/pid-control)
 - [Simple LQR](explanations/simple-lqr)
 
 #### Algoritmos de path finding
