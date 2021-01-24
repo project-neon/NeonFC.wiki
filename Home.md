@@ -12,9 +12,9 @@ Essa Wiki tem como objetivo documentar a estrutura, algoritmos e tecnologias usa
 - [strategy](strategy)
 - [algorithms](algorithms)
 
-### Usando o NeonFC para IEEE VSSS Virtual com FIRASim
+### Usando o NeonFC para IEEE VSS Virtual com FIRASim
 
-- [Conhecendo a Modalidade](ieee-virtual/conhecendo-a-modalidade)
+- [Conhecendo a Modalidade](IEEE-VSS-virtual---conhecendo-a-modalidade)
 - [Instalando o Firasim (Simulador)](ieee-virtual---instalando-o-firasim)
 - [Instalando o NeonFC](ieee-virtual---instalando-o-neonfc)
 - [Iniciando um partida](ieee-virtual---iniciando-uma-partida)
