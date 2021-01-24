@@ -24,7 +24,7 @@ pip3 install -r requirements.txt
 
 No FiraSIM:
 
-![Aba de Comunicação do FIRASim](readme/FiraSIM-comtab.png "Aba de Comunicação do FIRASim")
+![Aba de Comunicação do FIRASim](https://github.com/project-neon/NeonFC/blob/master/readme/FiraSIM-comtab.png "Aba de Comunicação do FIRASim")
 
 No ```config.json```:
 
