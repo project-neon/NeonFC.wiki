@@ -4,13 +4,7 @@ Essa Wiki tem como objetivo documentar a estrutura, algoritmos e tecnologias usa
 - [Fluxograma do NeonFC](fluxograma-neonfc)
 
 ### Modulos
-- [match](match)
-- [vision](vision)
-- [comm](comm)
-- [entities](entities)
-- [controller](controller)
-- [strategy](strategy)
-- [algorithms](algorithms)
+- Work in Progress
 
 ### Usando o NeonFC para IEEE VSS Virtual com FIRASim
 
