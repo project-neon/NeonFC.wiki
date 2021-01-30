@@ -1,6 +1,6 @@
 #### Para usar o NeonFC você irá precisar ter instalado em sua máquina:
 
-- Python >=3.7.x
+- Python >= 3.7.x
 - PiPy
 - Google protobuf
 
@@ -20,7 +20,7 @@ cd NeonFC
 pip3 install -r requirements.txt
 ```
 
-2.1. Antes de executar, é importante checar o arquivo de configuração para verificar se as portas e endereços de rede estão compativeis com o software de simulação.
+2.1. Antes de executar, é importante checar o arquivo de configuração ```config.json``` para verificar se as portas e endereços de rede estão compatíveis com o software de simulação.
 
 No FiraSIM:
 
@@ -44,4 +44,4 @@ No ```config.json```:
 }
 ```
 
-3. Agora é só rodar ```Python main.py```
+3. Agora é só rodar ```python3 main.py```

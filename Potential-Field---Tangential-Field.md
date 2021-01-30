@@ -11,7 +11,7 @@ Campos Potenciais
 | multiplier   | Velocidade máxima desse comportamento, em m/s                |
 | field_limits | Aplica as dimensoes do campo, caso você deseje que a função não funcione fora do campo (por exemplo, dentro dos gols) |
 | clockwise    | Define se o comportamento sera horario ou anti-horario, ```true``` para horario |
-| K            | Constante de amortecimento da função tangencial, por padrão é 1/25000, nulo sera o valor padrão |
+| K            | Constante de amortecimento da função tangencial, se deixar como nulo, será atribuído o valor padrão de 1/25000 |
 
 ### Campo Tangencial (TangentialField)
 
