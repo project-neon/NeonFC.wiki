@@ -6,6 +6,11 @@ Essa Wiki tem como objetivo documentar a estrutura, algoritmos e tecnologias usa
 ### Modulos
 - Work in Progress
 
+### Estrategias
+- [Como criar uma estrategia](estrategias---como-criar-uma-estrategia)
+- [Como criar um Coach](estrategias---como-criar-um-coach)
+
+
 ### Usando o NeonFC para IEEE VSS Virtual com FIRASim
 
 - [Conhecendo a Modalidade](IEEE-VSS-virtual---conhecendo-a-modalidade)
