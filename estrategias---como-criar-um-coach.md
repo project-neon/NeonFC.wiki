@@ -11,7 +11,7 @@ Uma instancia de ```Coach``` precisa ter apenas dois metodos:
 * ```decide```: esse metodo devera atribuir para cada robot uma nova estrategia. É importante que após a execucao desse metodo cada robo tenha uma estrategia valida, caso contrario o NeonFC ira quebrar.
 
 
-### Exemplo de Coach: Atribuidor simples
+### Exemplo 1: Atribuidor simples
 
 Nesse exmplo, usamos as estrategias da Larc2020 de forma que, sempre os robos de id 0,1 e 2 receberam as estrategias ```Goalkeeper```, ```Attacker``` e ```Midfielder``` consecutivamente.
 
@@ -38,7 +38,7 @@ class Coach(object):
 
 Nesse caso, nada é necessario alem de uma simples iteração, sabemos através da criação da lista ```match.robots``` que ela sempre sera ordenada. então a atribuição funcionara sempre.
 
-### Exemplo de Coach: larc2020.py
+### Exemplo 2: larc2020.py
 
 Esse exemplo é o coach utilizado pela equipe Project Neon na LARC 2020. Ele tambem pode ser encontrado [nesse link](https://github.com/project-neon/NeonFC/blob/master/entities/coach/larc2020.py).
 ```python3
