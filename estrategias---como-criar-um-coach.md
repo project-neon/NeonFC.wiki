@@ -89,3 +89,5 @@ class Coach(object):
     def elect_midfielder(self, robot):
         return 1
 ```
+
+Assim que estiver familiarizado com a funçao do objeto ```coach``` você pode experimentar a criacao atraves do [Playbook](estrategias---criando-um-coach-com-playbook)
