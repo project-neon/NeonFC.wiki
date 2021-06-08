@@ -9,6 +9,7 @@ Essa Wiki tem como objetivo documentar a estrutura, algoritmos e tecnologias usa
 ### Estrategias
 - [Como criar uma estrategia](estrategias---como-criar-uma-estrategia)
 - [Como criar um Coach](estrategias---como-criar-um-coach)
+   - [Criando o coach com playbook](estrategias---criando-um-coach-com-playbook)
 
 
 ### Usando o NeonFC para IEEE VSS Virtual com FIRASim
