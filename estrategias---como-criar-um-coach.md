@@ -1,0 +1,92 @@
+Um coach é um modulo especial no NeonFC. Coach é tratado no sistema como uma entidade.
+
+Um coach é instanciado no objeto Match (ver ```def start```). Durante sua inicializacao ele verifica pela chave ```match.coach_name``` para instanciar a classe certa. Para isso e necessario adicionar a relacao chave/valor na variavel ```AVAILABLE_COACHES```, dentro de ```match.py```.
+
+O Coach é executado durante toda iteração do loop principal, no update do ```match```. Ele é encarregado de atribuir uma ```strategy``` para cada instancia ```Robot``` na lista ```match.robots```. Em outras palavras: Para cada robo pertencente a equipe, ```coach``` escolhe uma estrategia para ele a cada frame. Essa tomada de decisao é feita no metodo ```coach.decide```.
+
+Uma instancia de ```Coach``` precisa ter apenas dois metodos:
+
+* ```__init__``` (construtor): no metodo construtor devera ser passado a referencia da ```match```. Aqui você podera instanciar as estrategias contidas no seu coach, assim como objetos auxiliares para a tomada de decisao.
+
+* ```decide```: esse metodo devera atribuir para cada robot uma nova estrategia. É importante que após a execucao desse metodo cada robo tenha uma estrategia valida, caso contrario o NeonFC ira quebrar.
+
+
+### Exemplo de Coach: Atribuidor simples
+
+Nesse exmplo, usamos as estrategias da Larc2020 de forma que, sempre os robos de id 0,1 e 2 receberam as estrategias ```Goalkeeper```, ```Attacker``` e ```Midfielder``` consecutivamente.
+
+```python3
+import algorithms
+import strategy
+import math
+from commons.math import angular_speed, speed, rotate_via_numpy, unit_vector
+
+class Coach(object):
+    def __init__(self, match):
+        self.match = match
+        self.constraints = [
+            strategy.larc2020.GoalKeeper(self.match),
+            strategy.larc2020.Attacker(self.match),
+            strategy.larc2020.MidFielder(self.match)
+        ]
+    
+    def decide (self):
+        robots = [r.robot_id for r in self.match.robots]
+        for robot_id in robots:
+            if self.match.robots[robot_id].strategy is None:
+                self.match.robots[robot_id].strategy = self.constraints[robot_id]
+```
+
+Nesse caso, nada é necessario alem de uma simples iteração, sabemos através da criação da lista ```match.robots``` que ela sempre sera ordenada. então a atribuição funcionara sempre.
+
+### Exemplo de Coach: larc2020.py
+
+Esse exemplo é o coach utilizado pela equipe Project Neon na LARC 2020. Ele tambem pode ser encontrado [nesse link](https://github.com/project-neon/NeonFC/blob/master/entities/coach/larc2020.py).
+```python3
+import algorithms
+import strategy
+import math
+from commons.math import angular_speed, speed, rotate_via_numpy, unit_vector
+
+class Coach(object):
+    def __init__(self, match):
+        self.match = match
+        self.constraints = [
+            #estratégia - função eleitora - prioridade
+            (strategy.larc2020.GoalKeeper(self.match), self.elect_goalkeeper, 0),
+            (strategy.larc2020.Attacker(self.match), self.elect_attacker, 0),
+            (strategy.larc2020.MidFielder(self.match), self.elect_midfielder, 0)
+        ]
+    
+    def decide (self):
+        robots = [r.robot_id for r in self.match.robots]
+        for strategy, fit_fuction, priority in self.constraints:
+            elected = -1
+            best_fit = -99999
+            for robot_id in robots:
+                robot_fit = fit_fuction(self.match.robots[robot_id])
+                if (robot_fit > best_fit):
+                    best_fit = robot_fit
+                    elected = robot_id
+            if self.match.robots[elected].strategy is None:
+                self.match.robots[elected].strategy = strategy
+            elif self.match.robots[elected].strategy.name != strategy.name:
+                self.match.robots[elected].strategy = strategy
+                self.match.robots[elected].start()
+            robots.remove(elected)
+    
+    def elect_attacker(self, robot):
+        dist_to_ball = math.sqrt(
+            (robot.x - self.match.ball.x)**2 + (robot.y - self.match.ball.y)**2
+        )
+        return 1000 - dist_to_ball
+
+    def elect_goalkeeper(self, robot):
+        dist_to_goal = math.sqrt(
+            (robot.x - 0)**2 + (robot.y - 0.65)**2
+        )
+        return 1000 - dist_to_goal
+
+    def elect_midfielder(self, robot):
+        return 1
+```
