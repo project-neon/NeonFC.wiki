@@ -33,8 +33,7 @@ class Coach(object):
     def decide (self):
         robots = [r.robot_id for r in self.match.robots]
         for robot_id in robots:
-            if self.match.robots[robot_id].strategy is None:
-                self.match.robots[robot_id].strategy = self.constraints[robot_id]
+            self.match.robots[robot_id].strategy = self.constraints[robot_id]
 ```
 
 Nesse caso, nada é necessario alem de uma simples iteração, sabemos através da criação da lista ```match.robots``` que ela sempre sera ordenada. então a atribuição funcionara sempre.
