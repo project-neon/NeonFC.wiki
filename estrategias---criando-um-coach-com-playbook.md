@@ -36,7 +36,7 @@ class Coach(object):
 
 ```
 
-![](https://gist.github.com/Alexsandr0x/6ed90fb291276510972fe60d0705e671#file-neonfc_vsss_playbook_machine_state-svg)
+![_](https://gist.github.com/Alexsandr0x/6ed90fb291276510972fe60d0705e671#file-neonfc_vsss_playbook_machine_state-svg)
 
 Nesse coach, temos duas "jogadas": ```one to one``` e ```unstuck```. E entre elas existem duas transicoes: ```stuck_trigger``` e ```wait_for_trigger```.
 
