@@ -36,6 +36,8 @@ class Coach(object):
 
 ```
 
+![](https://gist.github.com/Alexsandr0x/6ed90fb291276510972fe60d0705e671#file-neonfc_vsss_playbook_machine_state-svg)
+
 Nesse coach, temos duas "jogadas": ```one to one``` e ```unstuck```. E entre elas existem duas transicoes: ```stuck_trigger``` e ```wait_for_trigger```.
 
 no comando ```self.playbook.set_play(one_to_one_play)``` definimos que a jogada inicial sera ```one to one```. Dessa forma, o sistema ira rodar o que esta descrito nesse objeto ate que alguma transicao seja satisfeita. Nesse exemplo a transicao ```stuck_trigger``` veririca se um conjunto de robos com as estrategias passadas no construtor  estao em estado de ```stuck```. Caso estiverem o Playbook troca para a jogada ```unstuck```.
