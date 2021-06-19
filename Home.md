@@ -30,3 +30,4 @@ Essa Wiki tem como objetivo documentar a estrutura, algoritmos e tecnologias usa
    * [Campo de ponto](Potential-Field---Point-Field)
    * [Campo de linha](Potential-Field---Line-Field)
    * [Campo tangencial](Potential-Field---Tangential-Field)
+- [Algoritmo A*](Algoritmo-A-estrela)

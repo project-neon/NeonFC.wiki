@@ -1,7 +1,5 @@
-# A* (A estrela)
-
-## Introdução
-"Algoritmo A* (Lê-se: A-estrela) é um algoritmo para Busca de Caminho. Ele busca o caminho em um grafo de um vértice inicial até um vértice final."
+# A* (A-estrela)
+"*Algoritmo A** *(Lê-se: A-estrela) é um algoritmo para Busca de Caminho. Ele busca o caminho em um grafo de um vértice inicial até um vértice final.*"
 Fonte: Wikipédia (https://pt.wikipedia.org/wiki/Algoritmo_A*)
 
 O A* é usado no NeonFC com um grafo de nós representando pontos no campo no qual o robô poderá percorrer. O A* retorna a lista de nós em ordem na qual o robô deve percorrer para chegar ao nó objetivo percorrendo a menor distância possível.
@@ -11,7 +9,7 @@ O NeonFC tem uma classe abstrata chamada FieldGraph para criar o grafo que será
 ## Criando estratégias
 Várias estratégias para criação de grafo no campo podem ser implementadas. Recomenda-se o uso do arquivo [asScratch.py](https://github.com/project-neon/NeonFC/blob/master/strategy/tests/asScratch.py) como molde para as novas estratégias.
 
-### Mais sobre A* e grafos
+## Mais sobre A* e grafos
 - [Algoritmo A* - Wikipédia, a enciclopédia livre.](https://pt.wikipedia.org/wiki/Algoritmo_A*)
 - [A* Search Algorithm - Geeks for Geeks.](https://www.geeksforgeeks.org/a-search-algorithm/)
 - [A* (A-star) Algorithm - BogoToBogo](https://www.bogotobogo.com/Algorithms/path_finding_algorithm.php)
