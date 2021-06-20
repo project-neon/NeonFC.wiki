@@ -1,6 +1,6 @@
 # A* (A-estrela)
 "*Algoritmo A** *(Lê-se: A-estrela) é um algoritmo para Busca de Caminho. Ele busca o caminho em um grafo de um vértice inicial até um vértice final.*"
-Fonte: Wikipédia (https://pt.wikipedia.org/wiki/Algoritmo_A*)
+Fonte: [Wikipédia](https://pt.wikipedia.org/wiki/Algoritmo_A*)
 
 O A* é usado no NeonFC com um grafo de nós representando pontos no campo no qual o robô poderá percorrer. O A* retorna a lista de nós em ordem na qual o robô deve percorrer para chegar ao nó objetivo percorrendo a menor distância possível.
 
