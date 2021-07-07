@@ -12,7 +12,7 @@ O NeonFC trabalha com dois conceitos importantes que devem ser bem entendidos pa
 
 Durante esse guia iremos seguir essas etapas:
 
-* [Criar um Coach basico](Guia de Colaboracao: Criando um coach basico)
+* [Criar um Coach basico](Guia-de-Colaboracao:--Criando-um-coach-basico)
 * Criar uma Strategy de goleiro simples (campos potenciais)
 * Criar uma Strategy de atacante simples (campos potenciais)
 * Criar uma Strategy de meio campista simples (campos potenciais)
