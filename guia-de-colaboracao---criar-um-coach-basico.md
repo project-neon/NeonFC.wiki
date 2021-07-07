@@ -46,8 +46,9 @@ from entities.coach.coach import BaseCoach
 import strategy
 
 class Coach(BaseCoach): # heranca da classe abstrata
+    NAME = "MY-COACH"
     def __init__(self, match):
-        super().__init__(match, "MY-COACH") # chamada do metodo da classe mae
+        super().__init__(match) # chamada do metodo da classe mae
 
         # vamos usar strategies de teste por enquanto, essa deixa o robo parado
         self.attacker_strategy = strategy.tests.Idle(self.match)
