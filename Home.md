@@ -11,6 +11,8 @@ Essa Wiki tem como objetivo documentar a estrutura, algoritmos e tecnologias usa
 - [Como criar um Coach](estrategias---como-criar-um-coach)
    - [Criando o coach com playbook](estrategias---criando-um-coach-com-playbook)
 
+- [Guia de Colaboracao](guia-de-colaboracao---criando-seu-time)
+
 
 ### Usando o NeonFC para IEEE VSS Virtual com FIRASim
 
