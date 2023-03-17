@@ -1,6 +1,6 @@
 #### Para usar o NeonFC você irá precisar ter instalado em sua máquina:
 
-- Python >= 3.7.x
+- Python 3.7 ou 3.8
 - PiPy
 - Google protobuf
 

@@ -1,19 +1,19 @@
-Um coach é um modulo especial no NeonFC. Coach é tratado no sistema como uma entidade.
+Um coach é um módulo especial no NeonFC. Coach é tratado no sistema como uma entidade.
 
-Um coach é instanciado no objeto Match (ver ```def start```). Durante sua inicializacao ele verifica pela chave ```match.coach_name``` para instanciar a classe certa. Para isso e necessario adicionar a relacao chave/valor na variavel ```AVAILABLE_COACHES```, dentro de ```match.py```.
+Um coach é instanciado no objeto match (ver ```def start```). Durante a sua inicializacao ele verifica pela chave ```match.coach_name``` para instanciar a classe certa. Para isso e necessario adicionar a relacao chave/valor na variavel ```AVAILABLE_COACHES```, dentro de ```match.py```.
 
-O Coach é executado durante toda iteração do loop principal, no update do ```match```. Ele é encarregado de atribuir uma ```strategy``` para cada instancia ```Robot``` na lista ```match.robots```. Em outras palavras: Para cada robo pertencente a equipe, ```coach``` escolhe uma estrategia para ele a cada frame. Essa tomada de decisao é feita no metodo ```coach.decide```.
+O coach é executado durante toda iteração do loop principal, no update do ```match```. Ele é encarregado por escolher qual comportamento ([estratégia](estrategias---como-criar-uma-estrategia.md)) cada um dos robôs da equipe vai seguir. Existem 3 maneiras que normamente usamos para fezer isso: estático, cada estratégia é passada sempre para o mesmo robô; dinâmico, o coach escolhe qual robô seguirá, qual estratéia baseado na função das suas posições; ou ainnda o coach playbook, mais informações podem ser encontradas [aqui](estrategias---criando-um-coach-com-playbook.md).
 
 Uma instancia de ```Coach``` precisa ter apenas dois metodos:
 
-* ```__init__``` (construtor): no metodo construtor devera ser passado a referencia da ```match```. Aqui você podera instanciar as estrategias contidas no seu coach, assim como objetos auxiliares para a tomada de decisao.
+* ```__init__``` (construtor): no metodo construtor devera ser passado a referência da ```match```. Aqui você podera instanciar as estratégias contidas no seu coach, assim como objetos auxiliares para a tomada de decisao.
 
-* ```decide```: esse metodo devera atribuir para cada robot uma nova estrategia. É importante que após a execucao desse metodo cada robo tenha uma estrategia valida, caso contrario o NeonFC ira quebrar.
+* ```decide```: esse metodo devera atribuir para cada robot uma nova estratégia. É importante que após a execucao desse metodo cada robo tenha uma estratégia valida, caso contrario o NeonFC irá quebrar.
 
 
 ### Exemplo 1: Atribuidor simples
 
-Nesse exmplo, usamos as estrategias da Larc2020 de forma que, sempre os robos de id 0,1 e 2 receberam as estrategias ```Goalkeeper```, ```Attacker``` e ```Midfielder``` consecutivamente.
+Nesse exmplo, usamos as estratégias da Larc2020 de forma que, sempre os robos de id 0,1 e 2 receberam as estratégias ```Goalkeeper```, ```Attacker``` e ```Midfielder``` consecutivamente.
 
 ```python3
 import algorithms
@@ -36,7 +36,7 @@ class Coach(object):
             self.match.robots[robot_id].strategy = self.constraints[robot_id]
 ```
 
-Nesse caso, nada é necessario alem de uma simples iteração, sabemos através da criação da lista ```match.robots``` que ela sempre sera ordenada. então a atribuição funcionara sempre.
+Nesse caso, nada é necessario alem de uma simples iteração, sabemos através da criação da lista ```match.robots``` que ela sempre sera ordenada. Então a atribuição funcionara sempre.
 
 ### Exemplo 2: larc2020.py
 
