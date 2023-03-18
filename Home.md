@@ -34,8 +34,8 @@ Essa Wiki tem como objetivo documentar a estrutura, algoritmos e tecnologias usa
 - [PID Control](explanations---pid-control)
 - [Simple LQR](explanations---simple-lqr)
 
-#### Algoritmos de path finding
-- [Campos Potencias](Potential-Field)
+#### Algoritmos de path planning
+- [Campos Potenciais](Potential-Field)
    * [Campo de ponto](Potential-Field---Point-Field)
    * [Campo de linha](Potential-Field---Line-Field)
    * [Campo tangencial](Potential-Field---Tangential-Field)
