@@ -20,10 +20,10 @@ Essa Wiki tem como objetivo documentar a estrutura, algoritmos e tecnologias usa
 - Work in Progress
 
 ### Como Criar o seu Time
-- [O que é uma estrategia](estrategias---como-criar-uma-estrategia)
-  - [Player playbook](estrategias---criando-uma-estrategia-com-playbook)
-- [O que é um coach](estrategias---como-criar-um-coach)
-   - [Coach playbook](estrategias---criando-um-coach-com-playbook)
+- [O que é uma estrategia](conceitos---o-que-e-uma-estrategia)
+  - [Player playbook](conceitos---player-playbook)
+- [O que é um coach](conceitos---o-que-e-um-coach)
+   - [Coach playbook](conceitos---coach-playbook)
 
 
 - [Guia de Colaboracao](guia-de-colaboracao---criando-seu-time)

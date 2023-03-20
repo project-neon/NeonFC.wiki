@@ -2,7 +2,7 @@ Um coach é um módulo especial no NeonFC. Coach é tratado no sistema como uma 
 
 Um coach é instanciado no objeto match (ver ```def start```). Durante a sua inicializacao ele verifica pela chave ```match.coach_name``` para instanciar a classe certa. Para isso e necessario adicionar a relacao chave/valor na variavel ```AVAILABLE_COACHES```, dentro de ```match.py```.
 
-O coach é executado durante toda iteração do loop principal, no update do ```match```. Ele é encarregado por escolher qual comportamento ([estratégia](estrategias---como-criar-uma-estrategia.md)) cada um dos robôs da equipe vai seguir. Existem 3 maneiras que normamente usamos para fezer isso: estático, cada estratégia é passada sempre para o mesmo robô; dinâmico, o coach escolhe qual robô seguirá, qual estratéia baseado na função das suas posições; ou ainnda o coach playbook, mais informações podem ser encontradas [aqui](estrategias---criando-um-coach-com-playbook.md).
+O coach é executado durante toda iteração do loop principal, no update do ```match```. Ele é encarregado por escolher qual comportamento ([estratégia](conceitos---o-que-e-uma-estrategia.md)) cada um dos robôs da equipe vai seguir. Existem 3 maneiras que normamente usamos para fezer isso: estático, cada estratégia é passada sempre para o mesmo robô; dinâmico, o coach escolhe qual robô seguirá, qual estratéia baseado na função das suas posições; ou ainnda o coach playbook, mais informações podem ser encontradas [aqui](conceitos---coach-playbook.md).
 
 Uma instancia de ```Coach``` precisa ter apenas dois metodos:
 
@@ -90,4 +90,4 @@ class Coach(object):
         return 1
 ```
 
-Assim que estiver familiarizado com a funçao do objeto ```coach``` você pode experimentar a criacao atraves do [Playbook](estrategias---criando-um-coach-com-playbook)
+Assim que estiver familiarizado com a funçao do objeto ```coach``` você pode experimentar a criacao atraves do [Playbook](conceitos---coach-playbook)
