@@ -12,7 +12,7 @@ Essa Wiki tem como objetivo documentar a estrutura, algoritmos e tecnologias usa
 - [Iniciando um partida](IEEE-VSS-virtual---Iniciando-uma-partida.md)
 #### IEEE VSSS Físicio
 - [Conhecendo a Modalidade](IEEE-VSS-fisico---conhecendo-a-modalidade.md)
-- [Instalando o SLL_Vision](IEEE-VSS-fisico---Instalando-o-SSL-VIsion.md)
+- [Instalando o VSS_Vision](IEEE-VSS-fisico---Instalando-o-SSL-VIsion.md)
 - [Iniciando um partida](IEEE-VSS-fisico---Iniciando-uma-partida.md)
 
 

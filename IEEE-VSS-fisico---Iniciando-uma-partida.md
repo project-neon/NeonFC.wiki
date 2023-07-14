@@ -4,7 +4,7 @@
 Ligue o SSL-Vision ou qualquer outra ferramenta de visão computacional, dentro dele faça a segmentação de cores e outras configurações nescessárias.
 
 ### 2) Ligar os robôs
-Garanta que os robôs estão ligados e com as tags corretas. Caso não queira testar com todos os robôs, não é nescessário maner todos ligados.
+Garanta que os robôs estão ligados e com as tags corretas. Caso não queira testar com todos os robôs, não é nescessário manter todos ligados.
 
 ### 3) Conectar a estação
 Para realizar a comunicação com os robôs por esp-now é nescessario ligar a esp32 estação ao notebook.
