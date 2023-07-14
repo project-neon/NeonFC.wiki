@@ -1,19 +1,18 @@
 Campos Potenciais (ou potential-fields) é uma estratégia de path planning comum no ambiente de robôs moveis. Ela consiste em criarmos um campo vetorial ```F(x, y) = u, v``` onde ```x, y, t``` é a posição atual do meu robô, ```F``` é o campo potencial e ```u, v``` são os vetores velocidade.
 
-A implementação atual de campos [potenciais no NeonFC](https://github.com/project-neon/NeonFC/tree/master/algorithims/potential_fields) consiste em um sistema de somatório de diversos campos que podem simultaneamente influenciar a atuação do robô, tendo diversas definições de campos, como campos de ponto, linha e campos tangenciais.
+A implementação atual de campos [potenciais no NeonFC](https://github.com/project-neon/NeonFC/tree/master/algorithms/potential_fields) consiste em um sistema de somatório de diversos campos que podem simultaneamente influenciar a atuação do robô, tendo diversas definições de campos, como campos de ponto, linha e campos tangenciais.
 
 ### Como Criar uma estratégia com Campos Potenciais?
 
 Você deve primeiro usar um template vazio de um objeto de estratégia, é importante que ele seja uma classe filha de ```BaseStrategy.Strategy```. Da seguinte forma:
 
 ```Python3
-import algorithims
+from algorithms import PotentialField, PointField, LineField
 from strategy.BaseStrategy import Strategy
 
 class ExampleStrategy(Strategy):
     def __init__(self, match):
         super().__init__(match)
-
 
     def start(self, robot=None):
         super().start(robot=robot)
@@ -23,7 +22,6 @@ class ExampleStrategy(Strategy):
         if robot:
             self.robot = robot
 
-
     def decide(self):
         return 0, 0
 ```
@@ -32,13 +30,14 @@ Agora, podemos instanciar um objeto base no nosso método construtor, esse objet
 ```Python3
     def __init__(self, match):
         super().__init__(match)
-        self.field = algorithims.fields.PotentialField(
+        
+        self.field = PotentialField(
             self.match,
-            name="{}|FieldBehaviour".format(self.__class__)
+            name=f"{self.__class__}|FieldBehaviour"
         )
 ```
 
-Com isso, podemos, no método ```start``` adicionar campos a esse objeto ```self.field```. Para entender como criar cada campo procure pelas devidas documentações contida nessa wiki. Para facilitar, iremos adicionar dois campos simples, um ```PointField``` apontando para a bola e uma ```LineField``` impedindo dele entrar na pequena área.
+Com isso, podemos, no método ```start``` adicionar campos a esse objeto ```self.field```. Para entender como criar cada campo procure pelas devidas documentações contidas nessa wiki. Para facilitar, iremos adicionar dois campos simples, um ```PointField``` apontando para a bola e uma ```LineField``` impedindo dele entrar na pequena área.
 
 ```Python3
 
@@ -46,7 +45,7 @@ Com isso, podemos, no método ```start``` adicionar campos a esse objeto ```self
         super().start(robot=robot)
 
         self.field.add_field(
-            algorithims.fields.PointField(
+            PointField(
                 self.match,
                 target = lambda m: (m.ball.x, m.ball.y),
                 radius = 0.25, # 25 cm
@@ -57,7 +56,7 @@ Com isso, podemos, no método ```start``` adicionar campos a esse objeto ```self
         )
 
         self.field.add_field(
-            algorithims.fields.LineField(
+            LineField(
                 self.match,
                 target = (0, 0.650),
                 theta = math.pi/2,
@@ -79,13 +78,13 @@ Por fim, no metodo decide, precisamos computar, para uma dada posição ```x, y`
         return behaviour.compute([self.robot.x, self.robot.y])
 ```
 
-O método compute, do objeto behaviour (que atribuimos como o nosso field) já sera encarregado de fazer o calculo e enviar as velocidades ```vx, vy```.
+O método compute, do objeto behaviour (que atribuimos como o nosso field) já será encarregado de fazer o cálculo e enviar as velocidades ```vx, vy```.
 
 #### Dicas
 
-* Uma mesma estrategia pode ser quantos ```self.field``` quiser, o importante é que no método decide você crie uma heurística que escolha qual sera executado para cada caso.
+* Uma mesma estrategia pode ter quantos ```self.field``` quiser, o importante é que no método ```decide``` você crie uma heurística que escolha qual será executado para cada caso.
 
-* Lembre-se que caso dois campos operem na mesma região, eles irão se somar! o que pode acarretar em velocidades muito maiores do que você inicialmente desejava ou em espaços no campo onde o somatório zera, resultando no robô parado!
+* Lembre-se que caso dois campos operem na mesma região, eles irão se somar! O que pode acarretar em velocidades muito maiores do que você inicialmente desejava ou em espaços no campo onde o somatório zera, resultando no robô parado!
 
 * Considere que haverão outros robôs em campo e também as paredes, considere se o campo potencial que você esta construindo é possível, se possível teste a exaustão!
 
