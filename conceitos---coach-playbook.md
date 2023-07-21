@@ -1,8 +1,8 @@
-O *Playbook* é uma estrutura alternativa para se criar coachs, ele funciona como uma [maquina de estados](https://pt.wikipedia.org/wiki/M%C3%A1quina_de_estados_finita) onde cada transicao (chamada de ```trigger```) pode ser ativavel por alguma flag visivel no NeonFC e cada estado (chamado de ```Play```) e um conjunto de ```strategy``` a serem atribuidas aos robos.
+O *Playbook* é uma estrutura alternativa para se criar coachs, ele funciona como uma [máquina de estados](https://pt.wikipedia.org/wiki/M%C3%A1quina_de_estados_finita) onde cada transição (chamada de ```trigger```) pode ser ativado por alguma flag vísivel no NeonFC e cada estado (chamado de ```Play```) é um conjunto de ```strategy``` a serem atribuídas aos robôs.
 
-Um exemplo dessa implementacao pode ser vista no codigo usado para a ironcup 2021:
+Um exemplo dessa implementação pode ser vista no código usado para a IRONCup 2021:
 
-```Python3
+```python
 import algorithms
 import strategy
 from entities import plays
@@ -38,10 +38,10 @@ class Coach(object):
 
 ![](https://raw.githubusercontent.com/gist/Alexsandr0x/6ed90fb291276510972fe60d0705e671/raw/8a5b84360bc7a963252c16beb44d45cc60948945/neonfc_vsss_playbook_machine_state.svg)
 
-Nesse coach, temos duas "jogadas": ```one to one``` e ```unstuck```. E entre elas existem duas transicoes: ```stuck_trigger``` e ```wait_for_trigger```.
+Nesse coach, temos duas "jogadas": ```one to one``` e ```unstuck```. E entre elas existem duas transições: ```stuck_trigger``` e ```wait_for_trigger```.
 
-no comando ```self.playbook.set_play(one_to_one_play)``` definimos que a jogada inicial sera ```one to one```. Dessa forma, o sistema ira rodar o que esta descrito nesse objeto ate que alguma transicao seja satisfeita. Nesse exemplo a transicao ```stuck_trigger``` veririca se um conjunto de robos com as estrategias passadas no construtor  estao em estado de ```stuck```. Caso estiverem o Playbook troca para a jogada ```unstuck```.
+No comando ```self.playbook.set_play(one_to_one_play)``` definimos que a jogada inicial será ```one to one```. Dessa forma, o sistema irá rodar o que está descrito nesse objeto até que alguma transição seja satisfeita. Nesse exemplo, a transição ```stuck_trigger``` verifica se um conjunto de robôs com as estratégias passadas no construtor estão em estado de ```stuck```. Caso estiverem, o Playbook troca para a jogada ```unstuck```.
 
-Atualmente, apenas esses dois triggers estao implementados, porem as implementacoes atuais servem de prova de conceito para um momento futuro, onde possamos criar transicoes para estrategias de bola parada.
+Atualmente, apenas esses dois triggers estão implementados, porém as implementações atuais servem de prova de conceito para um momento futuro, onde possamos criar transições para estratégias de bola parada.
 
-Para entender como cada um desses objetos esta implementado olhar os modulos [desse diretorio](https://github.com/project-neon/NeonFC/tree/master/entities/plays).
+Para entender como cada um desses objetos está implementado, olhe os módulos [desse diretório](https://github.com/project-neon/NeonFC/tree/master/entities/plays).

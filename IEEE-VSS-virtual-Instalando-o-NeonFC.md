@@ -6,7 +6,7 @@
 
 Além de uma interface que irá enviar os dados do campo. Atualmente o [FIRASim](https://github.com/fira-simurosot/FIRASim) é suportado.
 
-#### passo-a-passo da instalação:
+#### Passo-a-Passo da instalação:
 
 1. Clonar o repositório
 ```bash

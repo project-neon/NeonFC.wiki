@@ -1,27 +1,27 @@
-O NeonFC e um sistema criado para ser facil a criacao de novas estrategias, considerando qualquer algoritmo de controle ou _path-planning_. Porem, para comecar a implementar por sua conta a estrategia de um time inteiro e importante conhecer os principais modulos do software e como eles se comunicam.
+O NeonFC é um sistema criado para ser fácil a criação de novas estratégias, considerando qualquer algoritmo de controle ou _path-planning_. Porém, para comecar a implementar por sua conta a estratégia de um time inteiro é importante conhecer os principais módulos do software e como eles se comunicam.
 
-Esse guia tem como objetivo mostrar passo a passo como cria uma estrategia do zero.
+Esse guia tem como objetivo mostrar passo a passo como cria uma estratégia do zero.
 
 ### Conceitos Iníciais:
 
-O NeonFC trabalha com dois conceitos importantes que devem ser bem entendidos para que possamos criar estrategias:
+O NeonFC trabalha com dois conceitos importantes que devem ser bem entendidos para que possamos criar estratégias:
 
-* **Coach**: Coaches sao modulos que sao iniciados logo na execucao do NeonFC, eles sao responsaveis, a todo frame, atribuir a cada um dos robos uma _Strategy_. Dentro do coach, tambem podemos implementar posicionamento de faltas.
+* **Coach**: Coaches são módulos que são iniciados logo na execução do NeonFC, eles são responsáveis, a todo frame, atribuir a cada um dos robôs uma _Strategy_. Dentro do coach, também podemos implementar posicionamento de faltas.
 
-* **Strategy**: Strategies sao modulos responsaveis por encapsular toda a logica por tras da tomada de decisao do robo, um objeto _Robot_ precisa de uma strategy para que possa calcular sua tomada de decisao. Dentro de Strategy precisamos manipular qualquer algoritmo necessario para tomar decisoes.
+* **Strategy**: Strategies são módulos responsáveis por encapsular toda a lógica por trás da tomada de decisão do robô, um objeto _Robot_ precisa de uma strategy para que possa calcular sua tomada de decisão. Dentro de Strategy precisamos manipular qualquer algoritmo necessário para tomar decisões.
 
-Para enter melhor como esses conceitos funcionam leia paginas:
+Para entender melhor como esses conceitos funcionam leia as páginas:
 
 * [O que é um coach](conceitos---o-que-e-um-coach.md)
 * [O que é uma estratégia](conceitos---o-que-e-um-coach.md)
 
 ### Etapas:
 
-#### 1) Criação do coach
+#### 1) Criação do coach:
 O primeiro passo é sempre criar um coach. Para isso adicione em ```NeonFC/entities/coach``` o seu arquivo ```nome_do_coach.py```. Normalmente seguimos o padrão ```[campeonato][ano]_[categoria].py```.
 
-Dentro do arquivo python é nescessário criar uma calsse coach que herda de ```BaseCoach```.
-````python3
+Dentro do arquivo python é necessário criar uma classe coach que herda de ```BaseCoach```.
+````python
 
 from entities.coach.coach import BaseCoach
 import strategy
@@ -34,15 +34,15 @@ class Coach(BaseCoach): # heranca da classe abstrata
         super().__init__(match) # chamada do metodo da classe mae
 
     def decide(self):
-        # o método decide é obrigatório. Ele é chamado toda iteração do NeonFC e é responsável por decidir qual 
-        # estratégia será passada para qual robô
+        # O método decide é obrigatório. 
+        # Ele é chamado toda iteração do NeonFC e é responsável 
+        # por decidir qual estratégia será passada para qual robô.
         pass
 ````
 
-Esse é o esqueleto básico de todo coach. Mas para que ele funcione ainda é nescessario instanciar as estratégias e escolher como elas serão passadas aos robôs.
+Esse é o esqueleto básico de todo coach. Mas para que ele funcione ainda é necessário instanciar as estratégias e escolher como elas serão passadas aos robôs.
 
-````python3
-
+````python
 from entities.coach.coach import BaseCoach
 import strategy
 
@@ -51,7 +51,7 @@ class Coach(BaseCoach):
     def __init__(self, match):
         super().__init__(match)
 
-        # instância as estratégias
+        # instancia as estratégias
         self._3 = strategy.iron2022.Midfielder(self.match)
         self._0 = strategy.iron2022.Attacker_LC(self.match)
         self._9 = strategy.iron2022.Goalkeeper(self.match)
@@ -72,11 +72,11 @@ class Coach(BaseCoach):
             self.match.robots[robot[0]].start()
 ````
 
-Esse exemplo é o que nos utilizamos durante a IronCup 2022 e a LARC 2022 na categoria físico. Aqui é possivel ver que as estratégias são instânciadas no init. E que o coach escolido foi um estático, ou seja, cada robô recebia sempre a mesma estratégia (robô 3 é sempre meio campo, o 0 sempre atacante e o 9 sempre goleiro).
+Esse exemplo é o que nos utilizamos durante a IRONCup 2022 e a LARC 2022 na categoria físico. Aqui é possivel ver que as estratégias são instanciadas no ```__init__```. E que o coach escolhido foi um estático, ou seja, cada robô recebia sempre a mesma estratégia (o robô 3 é sempre meio campo, o 0 sempre atacante e o 9 sempre goleiro).
 
 Após criar o coach é importante adicioná-lo a lista de coaches em ````NeonFC/entities/coach/__init__.py````
 
-````python3
+````python
 from entities.coach.coach import BaseCoach
 
 from entities.coach.iron2022 import Coach as IRON_2022

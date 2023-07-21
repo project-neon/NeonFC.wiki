@@ -1,8 +1,8 @@
-O *PlayerPlaybook* é uma maneira alternativa para se criar uma estratégia, ele funciona como uma [máquina de estados](https://pt.wikipedia.org/wiki/M%C3%A1quina_de_estados_finita) onde cada transicao (chamada de ```trigger```) pode ser aticada pelo estado do jogo (posições de robô e bola) e cada estado (chamado de ```PlayerPlay```) é um comportamento utilizado em uma situação específica.
+O *PlayerPlaybook* é uma maneira alternativa para se criar uma estratégia, ele funciona como uma [máquina de estados](https://pt.wikipedia.org/wiki/M%C3%A1quina_de_estados_finita) onde cada transição (chamada de ```trigger```) pode ser ativada pelo estado do jogo (posições de robô e bola) e cada estado (chamado de ```PlayerPlay```) é um comportamento utilizado em uma situação específica.
 
 Um exemplo dessa implementacao pode ser vista no codigo do atacante principal usado na modalidade física para a ironcup 2023:
 
-```python3
+```python
 from controller.PID_control import PID_W_control, PID_control
 from strategy.BaseStrategy import Strategy
 from strategy.utils.player_playbook import PlayerPlay, PlayerPlaybook, OnInsideBox, OnNextTo, AndTransition
@@ -72,9 +72,8 @@ Esse trecho é uma simplificação que omite tanto a lógica das plays, quanto a
 ![](images/playerplaybook_example.svg)
 
 Na estratégia acima (```MainStriker```), existem 3 ```PlayerPlay```, que podem ser entendidas como miniestratégias convencionais. Cada uma possui o seu controle ideal e as suas lógicas que guiam o movimento do robô.
-Na estratégia o ```PlayerPlaybook``` é criado. Ele recebe todas as plays e controla a partir das transições (```Triggers```) qual play será ativa em cada momento.
+Na estratégia, o ```PlayerPlaybook``` é criado. Ele recebe todas as plays e controla a partir das transições (```Triggers```) qual play será ativada em cada momento.
 
-O playbook pode se representado pelo grapho acima onde cada nó é uma play e cada arresta um trigger.
+O playbook pode se representado pelo grafo acima, onde cada nó é uma play e cada aresta um trigger.
 
-
-Vale ressaltar que aqui só foram utilizados triggers já existentes (disponíveis [aqui](https://github.com/project-neon/NeonFC/blob/master/entities/plays/playbook.py)), mas vocẽ tem a opção de criar novos dependendo das suas intenções. 
+Vale ressaltar que aqui só foram utilizados triggers já existentes (disponíveis [aqui](https://github.com/project-neon/NeonFC/blob/master/entities/plays/playbook.py)), mas vocẽ tem a opção de criar novos dependendo das suas intenções.

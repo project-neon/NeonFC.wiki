@@ -10,13 +10,14 @@ Essa Wiki tem como objetivo documentar a estrutura, algoritmos e tecnologias usa
 - [Conhecendo a Modalidade](IEEE-VSS-virtual---conhecendo-a-modalidade.md)
 - [Instalando o Firasim (Simulador)](IEEE-VSS-virtual--Instalando-o-Firasim.md)
 - [Iniciando um partida](IEEE-VSS-virtual---Iniciando-uma-partida.md)
-#### IEEE VSSS Físicio
+
+#### IEEE VSSS Físico
 - [Conhecendo a Modalidade](IEEE-VSS-fisico---conhecendo-a-modalidade.md)
-- [Instalando o VSS_Vision](IEEE-VSS-fisico---Instalando-o-SSL-VIsion.md)
+- [Instalando o VSS Vision](IEEE-VSS-fisico---Instalando-o-SSL-VIsion.md)
 - [Iniciando um partida](IEEE-VSS-fisico---Iniciando-uma-partida.md)
 
 
-### Modulos
+### Módulos
 - Work in Progress
 
 ### Como Criar o seu Time
@@ -26,9 +27,9 @@ Essa Wiki tem como objetivo documentar a estrutura, algoritmos e tecnologias usa
    - [Coach playbook](conceitos---coach-playbook)
 
 
-- [Guia de Colaboracao](guia-de-colaboracao---criando-seu-time)
+- [Guia de Colaboração](guia-de-colaboracao---criando-seu-time)
 
-### Algoritmos usados
+### Algoritmos
 
 #### Algoritmos de controle
 - [PID Control](explanations---pid-control)
@@ -40,3 +41,4 @@ Essa Wiki tem como objetivo documentar a estrutura, algoritmos e tecnologias usa
    * [Campo de linha](Potential-Field---Line-Field)
    * [Campo tangencial](Potential-Field---Tangential-Field)
 - [Algoritmo A*](Algoritmo-A-estrela)
+- [Algoritmo Limit-Cycle](Algoritmo-Limit-Cycle)

@@ -24,14 +24,14 @@ Exemplo de chamada:
 python3 main.py --config_file blue_team.json
 ```
 
-| Variavel             | Descrição                                                                                    |
+| Variável             | Descrição                                                                                    |
 |----------------------|----------------------------------------------------------------------------------------------|
-| referee              | ```true``` para o NeonFC respeitar os comandos do VSSReferee. ```false``` para não respeitar |
-| network.multicast_ip | Endereço de multicast do FiraSim                                                             |
-| network.host_ip      | Endereço para enviar comando dos robôs                                                       |
-| network.command_port | Porta para enviar comando dos robôs                                                          |
-| match.number_robots  | Número de robôs em cada time na partida                                                      |
-| match.team_color     | Cor que o time jogará                                                                        |
+| referee              | ```true``` para o NeonFC respeitar os comandos do VSSReferee. ```false``` para não respeitar. |
+| network.multicast_ip | Endereço de multicast do FiraSim.                                                             |
+| network.host_ip      | Endereço para enviar comando dos robôs.                                                       |
+| network.command_port | Porta para enviar comando dos robôs.                                                          |
+| match.number_robots  | Número de robôs em cada time na partida.                                                      |
+| match.team_color     | Cor que o time jogará.                                                                        |
 
 Caso o referee esteja ligado, os comandos serão enviados apenas quando o comando enviado pelo VSSReferee seja ```GAME_ON```.
 

@@ -1,6 +1,6 @@
-A modalidade IEEE VSSS Físico eetá presente em diverssas competições de robótica como a robocup e a LARC. Ela foi a primeira categoria praticada na project neon.
+A modalidade IEEE VSSS Físico está presente em diverssas competições de robótica como a robocup e a LARC. Ela foi a primeira categoria praticada na Project Neon.
 
-A modalidade consiste de duas equipes de 3 robôs cada. Objetivo é desenvolver robôs autonomos que possam ganhar uma partida de futebol. Para isso além dos 3 robôs cada equipe pode usar uma camêra posicionada a 2m de altura acima do campo e um notebook que coleta as imagens da camêra e manda instruções para os robôs.
+A modalidade consiste de duas equipes de 3 robôs cada. O objetivo é desenvolver robôs autônomos que possam ganhar uma partida de futebol. Para isso além dos 3 robôs cada equipe pode usar uma camêra posicionada a 2m de altura acima do campo e um notebook que coleta as imagens da câmera e manda instruções para os robôs.
 
 Eventos Recentes:
 * RSM 2023 (1º Troia, 2º Project Neon, 3º Rinobots)

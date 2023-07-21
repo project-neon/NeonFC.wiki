@@ -1,21 +1,21 @@
-Um coach é um módulo especial no NeonFC. Coach é tratado no sistema como uma entidade.
+Um coach é um módulo especial no NeonFC. O ```coach``` é tratado no sistema como uma entidade.
 
-Um coach é instanciado no objeto match (ver ```def start```). Durante a sua inicializacao ele verifica pela chave ```match.coach_name``` para instanciar a classe certa. Para isso e necessario adicionar a relacao chave/valor na variavel ```AVAILABLE_COACHES```, dentro de ```match.py```.
+Um coach é instanciado no objeto match (ver [```def start```](https://github.com/project-neon/NeonFC/blob/8b3c4aa5e14c7541d53f081011d13e9937eb170b/match/match_real_life.py#L38C8-L38C8)). Durante a sua inicialização, ele verifica pela chave ```match.coach_name``` para instanciar a classe certa. Para isso, é necessario adicionar a relação chave/valor na variável ```AVAILABLE_COACHES```, dentro de ```entities/coach/__init__.py```.
 
-O coach é executado durante toda iteração do loop principal, no update do ```match```. Ele é encarregado por escolher qual comportamento ([estratégia](conceitos---o-que-e-uma-estrategia.md)) cada um dos robôs da equipe vai seguir. Existem 3 maneiras que normamente usamos para fezer isso: estático, cada estratégia é passada sempre para o mesmo robô; dinâmico, o coach escolhe qual robô seguirá, qual estratéia baseado na função das suas posições; ou ainnda o coach playbook, mais informações podem ser encontradas [aqui](conceitos---coach-playbook.md).
+O coach é executado durante toda iteração do loop principal, no update do ```match```. Ele é encarregado por escolher qual comportamento ([estratégia](conceitos---o-que-e-uma-estrategia.md)) cada um dos robôs da equipe vai seguir. Existem 3 maneiras que normalmente usamos para fazer isso: estático, cada estratégia é passada sempre para o mesmo robô; dinâmico, o coach escolhe qual estratégia cada robô seguirá, baseado na função das suas posições; ou ainda o coach playbook, do qual mais informações podem ser encontradas [aqui](conceitos---coach-playbook.md).
 
-Uma instancia de ```Coach``` precisa ter apenas dois metodos:
+Uma instância de ```Coach``` precisa ter apenas dois métodos:
 
-* ```__init__``` (construtor): no metodo construtor devera ser passado a referência da ```match```. Aqui você podera instanciar as estratégias contidas no seu coach, assim como objetos auxiliares para a tomada de decisao.
+* ```__init__``` (construtor): No método construtor, deverá ser passada a referência da ```match```. Aqui, você poderá instanciar as estratégias contidas no seu coach, assim como objetos auxiliares para a tomada de decisão.
 
-* ```decide```: esse metodo devera atribuir para cada robot uma nova estratégia. É importante que após a execucao desse metodo cada robo tenha uma estratégia valida, caso contrario o NeonFC irá quebrar.
+* ```decide```: Esse método deverá atribuir para cada robô uma nova estratégia. É importante que após a execução desse método cada robô tenha uma estratégia válida, caso contrário o NeonFC irá quebrar.
 
 
 ### Exemplo 1: Atribuidor simples
 
-Nesse exmplo, usamos as estratégias da Larc2020 de forma que, sempre os robos de id 0,1 e 2 receberam as estratégias ```Goalkeeper```, ```Attacker``` e ```Midfielder``` consecutivamente.
+Nesse exmplo, usamos as estratégias da LARC 2020 de forma que, sempre os robôs de id 0, 1 e 2 recebem as estratégias ```Goalkeeper```, ```Attacker``` e ```Midfielder``` consecutivamente.
 
-```python3
+```python
 import algorithms
 import strategy
 import math
@@ -36,12 +36,13 @@ class Coach(object):
             self.match.robots[robot_id].strategy = self.constraints[robot_id]
 ```
 
-Nesse caso, nada é necessario alem de uma simples iteração, sabemos através da criação da lista ```match.robots``` que ela sempre sera ordenada. Então a atribuição funcionara sempre.
+Nesse caso, nada é necessário além de uma simples iteração, sabemos através da criação da lista ```match.robots``` que ela sempre será ordenada. Então a atribuição funcionará sempre.
 
 ### Exemplo 2: larc2020.py
 
-Esse exemplo é o coach utilizado pela equipe Project Neon na LARC 2020. Ele tambem pode ser encontrado [nesse link](https://github.com/project-neon/NeonFC/blob/master/entities/coach/larc2020.py).
-```python3
+Esse exemplo é o coach utilizado pela equipe Project Neon na LARC 2020.
+ <!-- Ele também pode ser encontrado [nesse link](https://github.com/project-neon/NeonFC/blob/master/entities/coach/larc2020.py). -->
+```python
 import algorithms
 import strategy
 import math
@@ -90,4 +91,4 @@ class Coach(object):
         return 1
 ```
 
-Assim que estiver familiarizado com a funçao do objeto ```coach``` você pode experimentar a criacao atraves do [Playbook](conceitos---coach-playbook)
+Assim que estiver familiarizado com a funçao do objeto ```coach``` você pode experimentar a criação através do [Playbook](conceitos---coach-playbook).

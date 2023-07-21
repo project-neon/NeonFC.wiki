@@ -1,7 +1,7 @@
-## Para iniciar uma partida do VSSS físico é nescessário alguns passos:
+## Para iniciar uma partida do VSSS físico é necessário alguns passos:
 
 ### 1) Preparar o vision
-Ligue o SSL-Vision ou qualquer outra ferramenta de visão computacional, dentro dele faça a segmentação de cores e outras configurações nescessárias.
+Ligue o VSS-Vision ou qualquer outra ferramenta de visão computacional, dentro dele faça a segmentação de cores e outras configurações nescessárias. Para configurar o sistema de visão, sugerimos o uso do [manual](https://drive.google.com/file/d/1x1NvX-WTTFeu-nJPDxRCuv9I5pESJWyN/view?usp=drive_link) desenvolvido por nós.
 
 ### 2) Ligar os robôs
 Garanta que os robôs estão ligados e com as tags corretas. Caso não queira testar com todos os robôs, não é nescessário manter todos ligados.
@@ -12,10 +12,10 @@ Após conectar é nescessario executar o comando que a inicia, para isso execute
 ```bash
 sudo chmod 666 [path]
 ```
-onde o ```[path]``` pode varriar, mas normalmente é ```\dev\ttyUSB0```, ```\dev\ttyUSB1``` ou ```\dev\ACM0```
+onde o ```[path]``` pode variar, mas normalmente é ```\dev\ttyUSB0```, ```\dev\ttyUSB1``` ou ```\dev\ACM0```.
 
 ### 4) Rodar o NeonFC
-O último passo é rodar o NeonFC. Para isso é nescessário um conjunto de constantes. Essas constantes podem ser passadas através do caminho de um arquivo json por variável de ambiente.
+O último passo é rodar o NeonFC. Para isso é necessário um conjunto de constantes. Essas constantes podem ser passadas através do caminho de um arquivo json por variável de ambiente.
 
 Exemplo de arquivo ```config_real_life.json```:
 ```json
@@ -46,7 +46,7 @@ Exemplo de arquivo ```config_real_life.json```:
 
 Exemplo de chamada:
 ```bash
-python3 main_real_life.py --config_file config_real_life.json
+python3 main_real_life.py --config_file=config_real_life.json
 ```
 
 | Variavel              | Descrição                                                                                |
