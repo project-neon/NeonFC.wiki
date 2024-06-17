@@ -12,7 +12,7 @@ Além de uma interface que irá enviar os dados do campo. Atualmente o [FIRASim]
 git clone https://github.com/project-neon/NeonFC.git
 ```
 
-2. Instalar dependências usando pipy:
+2. Instalar dependências usando poetry:
 
 ```bash
 cd NeonFC
