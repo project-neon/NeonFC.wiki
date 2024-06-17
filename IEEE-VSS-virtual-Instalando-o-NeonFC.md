@@ -1,8 +1,7 @@
 #### Para usar o NeonFC você irá precisar ter instalado em sua máquina:
 
-- Python 3.7 ou 3.8
-- PiPy
-- Google protobuf
+- Python == 3.12.1
+- Poetry
 
 Além de uma interface que irá enviar os dados do campo. Atualmente o [FIRASim](https://github.com/fira-simurosot/FIRASim) é suportado.
 
@@ -17,7 +16,7 @@ git clone https://github.com/project-neon/NeonFC.git
 
 ```bash
 cd NeonFC
-pip3 install -r requirements.txt
+poetry install
 ```
 
 2.1. Antes de executar, é importante checar o arquivo de configuração ```config.json``` para verificar se as portas e endereços de rede estão compatíveis com o software de simulação.
